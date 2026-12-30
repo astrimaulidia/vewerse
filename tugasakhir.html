@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fanverse Community</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Fan<span>verse</span> 💜</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#community">Community</a>
+        <a href="#post">Create Post</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <div class="profile">
+            <div class="cover"></div>
+            <div class="avatar">🎤</div>
+            <h2>Music Lovers</h2>
+            <p>Welcome to our fan community!</p>
+            <p class="members">12.8K Members</p>
+        </div>
+
+        <div class="menu">
+            <a href="#">🏠 Community Home</a>
+            <a href="#post">✍️ Write a Post</a>
+            <a href="#">📸 Media</a>
+            <a href="#">📅 Events</a>
+        </div>
+    </aside>
+
+    <main>
+        <h2 id="community">Community Feed ✨</h2>
+
+        <div class="composer" id="post">
+            <input type="text" id="username"
+                   placeholder="Your nickname">
+
+            <textarea id="message"
+                      placeholder="Share something with the community 💜"></textarea>
+
+            <button onclick="addPost()">Post ✨</button>
+        </div>
+
+        <div id="feed"></div>
+    </main>
+
+</div>
+
+<footer>
+    Made with 💜 by fans, for fans
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
